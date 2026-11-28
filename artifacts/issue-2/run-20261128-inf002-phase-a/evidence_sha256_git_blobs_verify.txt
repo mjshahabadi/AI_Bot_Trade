@@ -1,0 +1,22 @@
+run_id=run-20261128-inf002-phase-a
+evidence_head=f6d4af8e17a6e33a2e26367b9dcc04c331dc29ca
+method=python+git cat-file blob
+newline_conversion=none
+matches=15
+mismatches=0
+result=PASS
+OK  PHASE_A_HANDOFF.md
+OK  api_actions_permissions.json
+OK  api_branches.json
+OK  api_collaborators_redacted.json
+OK  api_main_protection_get.txt
+OK  api_rules_branches_main_get.txt
+OK  api_rulesets_get.txt
+OK  checksum_independent_verify.txt
+OK  deployment_order_and_rollback.md
+OK  discovery_snapshot.json
+OK  evidence_sha256.txt
+OK  gh_auth_status_redacted.txt
+OK  proposed_main_protection.json
+OK  run_manifest.json
+OK  safe_test_plan.md
