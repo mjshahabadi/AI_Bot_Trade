@@ -1,0 +1,7 @@
+﻿github.com
+  ✓ Logged in to github.com account mjshahabadi (keyring)
+  - Active account: true
+  - Git operations protocol: https
+  - Token: gho_[REDACTED]
+  - Token scopes: 'gist', 'read:org', 'repo', 'workflow'
+

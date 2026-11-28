@@ -1,0 +1,120 @@
+﻿{
+    "local_main_head":  "6bb80fc59a5b3114f3ec26d9acdba8e02d78e7f0",
+    "gh_cli":  {
+                   "auth_status_redacted":  "github.com\r\n  ✓ Logged in to github.com account mjshahabadi (keyring)\r\n  - Active account: true\r\n  - Git operations protocol: https\r\n  - Token: gho_[REDACTED]\r\n  - Token scopes: \u0027gist\u0027, \u0027read:org\u0027, \u0027repo\u0027, \u0027workflow\u0027\r\n",
+                   "version":  "gh version 2.106.0 (2026-11-25)",
+                   "available":  true
+               },
+    "local_behind_origin":  true,
+    "timestamp_utc":  "2026-11-28T15:28:39.4390724Z",
+    "origin_main":  "d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd",
+    "branch_protection_get":  {
+                                  "http_note":  "HTTP 404 Branch not protected (readable; not 403)",
+                                  "raw":  "gh.exe : gh: Branch not protected (HTTP 404)\r\nAt line:35 char:12\r\n+ $protRaw = \u0026 \"C:\\Program Files\\GitHub CLI\\gh.exe\" api repos/mjshahaba ...\r\n+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (gh: Branch not protected (HTTP 404):String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError\r\n \r\n{\"message\":\"Branch not protected\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"404\"}",
+                                  "exit_code":  1
+                              },
+    "remote_drift":  false,
+    "mutation_performed":  false,
+    "os":  "Windows_NT",
+    "worktrees":  [
+                      "C:/Project/ai_bot_trade                 6bb80fc [main]",
+                      "C:/Project/ai_bot_trade_inf003          8224d7e [test/issue-3-inf-003-env-doctor]",
+                      "C:/Project/ai_bot_trade_inf003_pmv      d5fa8fe (detached HEAD)",
+                      "C:/Project/ai_bot_trade_inf003_pmv_pub  f6e413b [evidence/issue-3-inf-003-postmerge]"
+                  ],
+    "actions_permissions":  {
+                                "raw":  "{\"enabled\":true,\"allowed_actions\":\"all\",\"sha_pinning_required\":false}"
+                            },
+    "rulesets_get":  {
+                         "raw":  "[]"
+                     },
+    "branches":  {
+                     "value":  [
+                                   {
+                                       "name":  "docs/issue-1-inf-001",
+                                       "protected":  false
+                                   },
+                                   {
+                                       "name":  "evidence/issue-3-inf-003-postmerge",
+                                       "protected":  false
+                                   },
+                                   {
+                                       "name":  "main",
+                                       "protected":  false
+                                   },
+                                   {
+                                       "name":  "test/issue-3-inf-003-env-doctor",
+                                       "protected":  false
+                                   }
+                               ],
+                     "Count":  4
+                 },
+    "codeowners_present":  false,
+    "independent_reviewer":  {
+                                 "collaborators_count":  1,
+                                 "self_approval_allowed":  false,
+                                 "reason":  "Only repository collaborator is owner mjshahabadi. No second GitHub identity with eligible approval permission exists. chatgpt-codex-connector historical reviews on PR #15 were COMMENTED only (not APPROVED). Self-approval is invalid and previously rejected HTTP 422. GPT CTO is acceptance authority but is not presently a distinct eligible GitHub reviewer account on this repository. Artificial reviewer accounts must not be created.",
+                                 "result":  "BLOCKED",
+                                 "commented_counts_as_approved":  false,
+                                 "collaborator_logins":  [
+                                                             "mjshahabadi"
+                                                         ]
+                             },
+    "baseline_expected":  "d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd",
+    "teams":  [
+
+              ],
+    "user_modifications_preserved":  true,
+    "host":  "WIN-8F5G6TCFF1J",
+    "phase":  "A-read-only-discovery",
+    "collaborators":  {
+                          "value":  [
+                                        {
+                                            "login":  "mjshahabadi",
+                                            "permissions":  {
+                                                                "admin":  true,
+                                                                "maintain":  true,
+                                                                "pull":  true,
+                                                                "push":  true,
+                                                                "triage":  true
+                                                            },
+                                            "role_name":  "admin"
+                                        }
+                                    ],
+                          "Count":  1
+                      },
+    "workflows":  {
+                      "raw":  "{\"total_count\":0}"
+                  },
+    "rules_on_main":  {
+                          "raw":  "[]"
+                      },
+    "local_branch":  "main",
+    "powershell":  "5.1.17763.9376",
+    "repository":  {
+                       "default_branch":  "main",
+                       "full_name":  "mjshahabadi/AI_Bot_Trade",
+                       "owner":  "mjshahabadi",
+                       "permissions":  {
+                                           "admin":  true,
+                                           "maintain":  true,
+                                           "pull":  true,
+                                           "push":  true,
+                                           "triage":  true
+                                       },
+                       "private":  false,
+                       "visibility":  "public"
+                   },
+    "authenticated_account":  {
+                                  "id":  32020042,
+                                  "login":  "mjshahabadi",
+                                  "type":  "User"
+                              },
+    "administrative_access":  {
+                                  "api_write_note":  "Phase A forbids mutation; write capability not exercised. Owner account has admin metadata + successful admin GETs.",
+                                  "api_write_exercised":  false,
+                                  "result":  "VERIFIED",
+                                  "api_read_verified":  true,
+                                  "metadata_admin":  true
+                              }
+}

@@ -1,0 +1,11 @@
+﻿{
+    "login":  "mjshahabadi",
+    "permissions":  {
+                        "admin":  true,
+                        "maintain":  true,
+                        "pull":  true,
+                        "push":  true,
+                        "triage":  true
+                    },
+    "role_name":  "admin"
+}

@@ -1,0 +1,55 @@
+{
+  "issue": 2,
+  "task_id": "INF-002",
+  "requirement_ids": [
+    "REQ-INF-002"
+  ],
+  "rule_ids": [
+    "RULE-GOV-002"
+  ],
+  "run_id": "run-20261128-inf002-phase-a",
+  "phase": "A-read-only-discovery",
+  "baseline_commit": "d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd",
+  "origin_main": "d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd",
+  "host": "WIN-8F5G6TCFF1J",
+  "execution_timestamp_utc": "2026-11-28T16:06:20.685985Z",
+  "mutation_performed": false,
+  "administrative_access": "VERIFIED",
+  "independent_reviewer": "BLOCKED",
+  "issue_status": "BLOCKED",
+  "acceptance_status": "NOT READY \u2014 Phase A discovery only; activation blocked",
+  "tests": [
+    {
+      "id": "TC-INF-002-A",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "TC-INF-002-B",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "TC-INF-002-C",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "TC-INF-002-D",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "TC-INF-002-E",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "TC-INF-002-F",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "TC-INF-002-G",
+      "status": "NOT RUN"
+    },
+    {
+      "id": "REG-INF-002-1",
+      "status": "NOT RUN"
+    }
+  ]
+}

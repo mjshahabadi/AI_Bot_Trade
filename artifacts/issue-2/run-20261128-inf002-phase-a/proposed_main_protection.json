@@ -1,0 +1,69 @@
+{
+  "phase": "A-proposal-only",
+  "applied": false,
+  "target_branch": "main",
+  "preferred_mechanism": "repository_ruleset",
+  "alternate_mechanism": "classic_branch_protection",
+  "codeowners": {
+    "enabled": false,
+    "reason": "No verified valid second identity exists; CODEOWNERS deferred until eligible reviewer identity is confirmed."
+  },
+  "required_status_checks": {
+    "enabled": false,
+    "contexts": [],
+    "reason": "No validated required CI checks exist on repository (workflows total_count not established as merge gates). Do not require nonexistent checks."
+  },
+  "repository_ruleset_proposal": {
+    "name": "protect-main-inf-002",
+    "target": "branch",
+    "enforcement": "active",
+    "conditions": {
+      "ref_name": {
+        "include": ["refs/heads/main"],
+        "exclude": []
+      }
+    },
+    "rules": [
+      {
+        "type": "pull_request",
+        "parameters": {
+          "required_approving_review_count": 1,
+          "dismiss_stale_reviews_on_push": true,
+          "require_code_owner_review": false,
+          "require_last_push_approval": true,
+          "required_review_thread_resolution": true,
+          "allowed_merge_methods": ["merge", "squash", "rebase"]
+        }
+      },
+      { "type": "non_fast_forward" },
+      { "type": "deletion" }
+    ],
+    "bypass_actors": [],
+    "notes": [
+      "No unauthorized administrator bypass actors.",
+      "Owner authorization for merge remains a separate governance gate from GitHub approval.",
+      "Activation blocked until independent eligible reviewer exists."
+    ]
+  },
+  "classic_branch_protection_proposal": {
+    "url": "PUT /repos/mjshahabadi/AI_Bot_Trade/branches/main/protection",
+    "body": {
+      "required_status_checks": null,
+      "enforce_admins": true,
+      "required_pull_request_reviews": {
+        "dismiss_stale_reviews": true,
+        "require_code_owner_reviews": false,
+        "required_approving_review_count": 1,
+        "require_last_push_approval": true
+      },
+      "restrictions": null,
+      "required_linear_history": false,
+      "allow_force_pushes": false,
+      "allow_deletions": false,
+      "block_creations": false,
+      "required_conversation_resolution": true,
+      "lock_branch": false,
+      "allow_fork_syncing": false
+    }
+  }
+}

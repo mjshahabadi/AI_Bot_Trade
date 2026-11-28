@@ -1,0 +1,20 @@
+run_id=run-20261128-inf002-phase-a
+baseline_commit=d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd
+method=sha256 of exact local published file bytes prior to git commit
+note=After commit, CTO should re-verify using git cat-file blob bytes at evidence HEAD
+OK=13
+MISMATCHES=0
+result=PASS
+OK  api_actions_permissions.json
+OK  api_branches.json
+OK  api_collaborators_redacted.json
+OK  api_main_protection_get.txt
+OK  api_rules_branches_main_get.txt
+OK  api_rulesets_get.txt
+OK  deployment_order_and_rollback.md
+OK  discovery_snapshot.json
+OK  gh_auth_status_redacted.txt
+OK  PHASE_A_HANDOFF.md
+OK  proposed_main_protection.json
+OK  run_manifest.json
+OK  safe_test_plan.md
