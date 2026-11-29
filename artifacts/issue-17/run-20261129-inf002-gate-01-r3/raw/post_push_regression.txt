@@ -1,0 +1,9 @@
+utc=2026-11-29T08:02:59.1280538Z
+origin_main=d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd	refs/heads/main
+rulesets=[]
+issue2={"labels":["status:blocked"],"updatedAt":"2026-11-28T17:26:47Z"}
+issue18={"labels":["status:backlog"],"updatedAt":"2026-11-28T17:26:25Z"}
+issue19={"labels":["status:backlog"],"updatedAt":"2026-11-28T17:26:27Z"}
+protection_match=HTTP/2.0 404 Not Found | gh: Branch not protected (HTTP 404) | {"message":"Branch not protected","documentation_url":"https://docs.github.com/rest/branches/branch-protection#get-branch-protection","status":"404"}
+evidence_head=56145678ded4c966d75d23e8a7f8d8ed4ff35a16
+content_commit=73a2759ddd2c182265ace2bdad7a9dccb3a89b9f
