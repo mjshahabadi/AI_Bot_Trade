@@ -1,0 +1,7 @@
+test_id,finding,expected,actual,inspection_status,runtime_status
+TC-DES-001,F03,"main baseline unchanged and object format sha1","origin/main d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd protected=false rulesets=0 object_format=sha1",PASS,NOT RUN
+TC-DES-002,F01 F02 F04 F06,"revised threats name controls and owner residuals","01_threat_model.md T5 T7 T15 T16 T17",PASS,NOT RUN
+TC-DES-003,F01,"protocols separate owner attestation from a GPT signature","05 and 06; gpt_cryptographic_signature has no success edge",PASS,NOT RUN
+TC-DES-004,F02,"enforcement options tied to docs and repo ownership","09_outage_and_merge_enforcement.md",PASS,NOT RUN
+TC-DES-005,F06,"interval tests do not rely on check expiry","SBX-OUT-HUMAN SBX-RACE-DEV SBX-RACE-REVOKE SBX-REPLAY designed and not executed",PASS,NOT RUN
+REG-DES-001,regression,"r1 preserved and production unchanged","r2 directory only; issue 2 updated_at 2026-11-28T17:26:47Z",PASS,NOT RUN

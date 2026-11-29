@@ -1,0 +1,25 @@
+{
+  "issue": 17,
+  "task_id": "INF-002-GATE-01",
+  "revision": "r2",
+  "reviewed_evidence_head": "74593684cc4c266a0a8cb39591f32493a43aeec1",
+  "baseline_commit": "d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd",
+  "object_format": "sha1",
+  "run_id": "run-20261129-inf002-gate-01-r2",
+  "mutation_performed": false,
+  "spend": 0,
+  "credentials_changed": false,
+  "ruleset_applied": false,
+  "issues_18_and_19": "not started",
+  "issue_2_updated_at_observed": "2026-11-28T17:26:47Z",
+  "findings": ["GATE01-F01", "GATE01-F02", "GATE01-F03", "GATE01-F04", "GATE01-F05", "GATE01-F06"],
+  "inspections": [
+    {"id": "TC-DES-001", "inspection_status": "PASS", "runtime_status": "NOT RUN"},
+    {"id": "TC-DES-002", "inspection_status": "PASS", "runtime_status": "NOT RUN"},
+    {"id": "TC-DES-003", "inspection_status": "PASS", "runtime_status": "NOT RUN"},
+    {"id": "TC-DES-004", "inspection_status": "PASS", "runtime_status": "NOT RUN"},
+    {"id": "TC-DES-005", "inspection_status": "PASS", "runtime_status": "NOT RUN"},
+    {"id": "REG-DES-001", "inspection_status": "PASS", "runtime_status": "NOT RUN"}
+  ],
+  "acceptance": "PENDING independent GPT CTO review of r2"
+}

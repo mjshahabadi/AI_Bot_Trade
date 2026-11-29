@@ -1,0 +1,54 @@
+{
+  "status": "NOT_APPLIED",
+  "do_not_post": true,
+  "schema": "ruleset-sketch-r2",
+  "name": "protect-main-inf-002-gate-r2",
+  "target": "branch",
+  "enforcement": "active",
+  "conditions": {
+    "ref_name": {
+      "include": ["refs/heads/main"],
+      "exclude": []
+    }
+  },
+  "bypass_actors": [
+    {
+      "actor_id": 0,
+      "actor_type": "Integration",
+      "bypass_mode": "pull_request"
+    }
+  ],
+  "rules": [
+    {"type": "update"},
+    {"type": "deletion"},
+    {"type": "non_fast_forward"},
+    {
+      "type": "pull_request",
+      "parameters": {
+        "required_approving_review_count": 0,
+        "dismiss_stale_reviews_on_push": false,
+        "require_code_owner_review": false,
+        "require_last_push_approval": false,
+        "required_review_thread_resolution": true,
+        "allowed_merge_methods": ["merge", "squash", "rebase"]
+      }
+    },
+    {
+      "type": "required_status_checks",
+      "parameters": {
+        "strict_required_status_checks_policy": true,
+        "do_not_enforce_on_create": false,
+        "required_status_checks": [
+          {"context": "cto-review-gate", "integration_id": 0},
+          {"context": "owner-merge-authorization", "integration_id": 0}
+        ]
+      }
+    }
+  ],
+  "notes": [
+    "actor_id 0 and integration_id 0 are placeholders.",
+    "The service merge call sets bypass_rules to false and sha to the validated head commit id.",
+    "Do not add a human or an admin role to bypass_actors.",
+    "Do not apply this document to mjshahabadi/AI_Bot_Trade."
+  ]
+}
