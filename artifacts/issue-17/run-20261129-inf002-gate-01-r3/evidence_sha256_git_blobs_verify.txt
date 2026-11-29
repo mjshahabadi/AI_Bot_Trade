@@ -1,8 +1,9 @@
-content_commit=73a2759ddd2c182265ace2bdad7a9dccb3a89b9f
+content_commit=1433fcf3a44f0b0d56dc4dfb0fd203bb5ef916d1
 method=sha256(git cat-file blob)
 inventory=artifacts/issue-17/run-20261129-inf002-gate-01-r3/FILE_INVENTORY.txt
-paths=36
+paths=38
 mismatches=0
 independent_reviewer_recompute=PENDING
 historical_cross_check=r2 00_finding_responses.md at b6a7311b1db585c2617c584a20f7e0e1cd466c2b matched a4912b33cce2d017559ea3134f81344985b2f322334c108e25b3936148c48b8a
-roundtrip=Verify-GitBlobSha256.ps1 -Expected evidence_sha256_git_blobs.txt returned verified=36 mismatches=0
+roundtrip=Verify-GitBlobSha256.ps1 -Expected evidence_sha256_git_blobs.txt returned verified=38 mismatches=0
+supersedes_manifest_commit=56145678ded4c966d75d23e8a7f8d8ed4ff35a16
