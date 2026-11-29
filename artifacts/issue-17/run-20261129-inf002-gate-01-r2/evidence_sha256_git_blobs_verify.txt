@@ -1,0 +1,32 @@
+run_id=run-20261129-inf002-gate-01-r2
+evidence_tree_head=b6a7311b1db585c2617c584a20f7e0e1cd466c2b
+method=sha256 of git cat-file blob bytes
+newline_conversion=none
+matches=24
+mismatches=0
+result=PASS
+excluded=evidence_sha256_git_blobs.txt and evidence_sha256_git_blobs_verify.txt
+OK  .gitattributes
+OK  00_finding_responses.md
+OK  01_threat_model.md
+OK  02_adr.md
+OK  03_trust_boundary.md
+OK  04_credential_isolation_plan.md
+OK  05_cto_review_protocol.md
+OK  06_owner_authorization_protocol.md
+OK  07_gate_state_machine.md
+OK  08_github_app_permission_design.md
+OK  09_outage_and_merge_enforcement.md
+OK  10_identifier_schema.md
+OK  11_semantic_evidence_validation.md
+OK  12_concurrency_replay_revocation.md
+OK  13_test_matrix.md
+OK  14_owner_decision_matrix.md
+OK  15_rtm_addendum.md
+OK  HANDOFF.md
+OK  inspections/INSPECTIONS.md
+OK  inspections/design_inspection_results.csv
+OK  proposed_ruleset_NOT_APPLIED.json
+OK  raw/credential_path_inventory.txt
+OK  raw/pr15_connector_reviews.json
+OK  run_manifest.json
