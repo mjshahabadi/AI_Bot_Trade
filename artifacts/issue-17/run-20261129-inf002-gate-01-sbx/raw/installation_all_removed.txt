@@ -1,0 +1,8 @@
+installation_id=187168444
+repository_selection=all
+app_id=5979469
+action=deleted
+delete_http=204
+installation_token_minted=false
+production_api_called_with_app_token=false
+reason=selection was all repositories, outside the approved sandbox-only installation

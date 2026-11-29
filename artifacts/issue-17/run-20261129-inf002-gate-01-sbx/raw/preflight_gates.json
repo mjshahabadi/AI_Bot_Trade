@@ -1,0 +1,52 @@
+[
+    {
+        "id":  "G-ACTOR",
+        "pass":  true,
+        "detail":  "login=mjshahabadi id=32020042 type=User"
+    },
+    {
+        "id":  "G-SCOPES",
+        "pass":  true,
+        "detail":  "gist, read:org, repo, workflow"
+    },
+    {
+        "id":  "G-MAIN-SHA",
+        "pass":  true,
+        "detail":  "d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd"
+    },
+    {
+        "id":  "G-PROD-RULES",
+        "pass":  true,
+        "detail":  "exit=0"
+    },
+    {
+        "id":  "G-PROD-PROTECTION",
+        "pass":  true,
+        "detail":  "exit=1"
+    },
+    {
+        "id":  "G-PROD-BRANCH-RULES",
+        "pass":  true,
+        "detail":  "exit=0"
+    },
+    {
+        "id":  "G-NO-SANDBOX",
+        "pass":  true,
+        "detail":  "owner_repo_count=8 collision=False"
+    },
+    {
+        "id":  "G-SEARCH",
+        "pass":  true,
+        "detail":  "total=0"
+    },
+    {
+        "id":  "G-NO-ORG",
+        "pass":  true,
+        "detail":  "org_count=0"
+    },
+    {
+        "id":  "G-EVIDENCE-HEAD",
+        "pass":  true,
+        "detail":  "37e86647548caeec84ddf67eecb281670c64a4e5"
+    }
+]

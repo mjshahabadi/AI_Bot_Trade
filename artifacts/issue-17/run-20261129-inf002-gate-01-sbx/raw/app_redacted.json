@@ -1,0 +1,19 @@
+{
+    "id":  5979469,
+    "slug":  "abt-gate-sandbox-sbx",
+    "client_id":  "Iv23liQqQwtZVnNXyRSk",
+    "html_url":  "https://github.com/apps/abt-gate-sandbox-sbx",
+    "permissions":  {
+                        "pull_requests":  "read",
+                        "contents":  "write",
+                        "checks":  "write",
+                        "metadata":  "read"
+                    },
+    "events":  [
+
+               ],
+    "extra_permissions":  [
+
+                          ],
+    "levels_ok":  true
+}

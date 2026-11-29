@@ -1,0 +1,25 @@
+{
+    "url":  "https://github.com/mjshahabadi/AI_Bot_Trade_Gate_Sandbox",
+    "setup_url":  "http://127.0.0.1:8791/setup",
+    "description":  "Issue 17 sandbox feasibility only. Not a production gate.",
+    "hook_attributes":  {
+                            "active":  false,
+                            "url":  "https://example.com/inf002-sbx-unused"
+                        },
+    "callback_urls":  [
+                          "http://127.0.0.1:8791/callback"
+                      ],
+    "setup_on_update":  true,
+    "default_events":  [
+
+                       ],
+    "name":  "ABT Gate Sandbox SBX",
+    "request_oauth_on_install":  false,
+    "default_permissions":  {
+                                "pull_requests":  "read",
+                                "contents":  "write",
+                                "checks":  "write"
+                            },
+    "public":  false,
+    "redirect_url":  "http://127.0.0.1:8791/callback"
+}

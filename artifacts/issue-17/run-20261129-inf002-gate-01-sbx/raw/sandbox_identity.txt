@@ -1,0 +1,7 @@
+repository=mjshahabadi/AI_Bot_Trade_Gate_Sandbox
+id=1476762352
+node_id=R_kgDOWAWa8A
+private=False
+visibility=public
+default_branch=main
+initial_sha=f32901b205dc94a9753d971ce35a5aee4a7c478d

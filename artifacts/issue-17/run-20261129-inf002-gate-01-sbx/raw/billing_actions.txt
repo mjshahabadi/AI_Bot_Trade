@@ -1,0 +1,3 @@
+exit=1
+{"message":"Not Found","documentation_url":"https://docs.github.com/rest/billing/billing#get-github-actions-billing-for-a-user","status":"404"}gh: Not Found (HTTP 404)
+gh: This API operation needs the "user" scope. To request it, run:  gh auth refresh -h github.com -s user

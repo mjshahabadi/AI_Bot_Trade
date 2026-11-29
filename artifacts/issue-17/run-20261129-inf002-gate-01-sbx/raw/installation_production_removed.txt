@@ -1,0 +1,11 @@
+installation_id=187179125
+repository_selection=selected
+selected_repository_id=1468659318
+selected_repository=mjshahabadi/AI_Bot_Trade
+action=deleted
+delete_http=204
+contents_read=false
+contents_write=false
+ruleset_write=false
+production_merge=false
+note=The installation repository list was read to verify scope. The only selected repository was production, so the installation was deleted before any sandbox probe.

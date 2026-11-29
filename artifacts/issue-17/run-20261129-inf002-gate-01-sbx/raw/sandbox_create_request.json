@@ -1,0 +1,10 @@
+{
+    "has_discussions":  false,
+    "name":  "AI_Bot_Trade_Gate_Sandbox",
+    "auto_init":  true,
+    "private":  false,
+    "has_issues":  false,
+    "has_wiki":  false,
+    "has_projects":  false,
+    "description":  "INF-002 Issue 17 isolated feasibility sandbox. Synthetic files only. Not production."
+}

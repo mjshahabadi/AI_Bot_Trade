@@ -1,0 +1,12 @@
+sha=d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd
+rulesets=0
+protection=gh.exe : gh: Branch not protected (HTTP 404)
+At line:8 char:540
++ ... (); $prot = & $gh api repos/mjshahabadi/AI_Bot_Trade/branches/main/pr ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (gh: Branch not protected (HTTP 404):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+{"message":"Branch not protected","documentation_url":"https://docs.github.com/rest/branches/branch-protection#get-branch-protection","status":"404"}
+
+utc=2026-11-29T17:12:41.8230799Z
