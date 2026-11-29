@@ -1,0 +1,87 @@
+{
+  "status": "NOT_APPLIED",
+  "do_not_post": true,
+  "enforcement_claim": "NONE",
+  "schema": "ruleset-sketch-r3",
+  "schema_note": "Shape checked against the 2022-11-28 REST excerpts in schema/rest_ruleset_excerpts.md. Not posted. Not enforced.",
+  "authorized_ruleset": {
+    "applicable": false,
+    "reason": "No App exists, so integration_id cannot be a real positive id. Activation with 0 or an omitted integration_id is rejected by preflight.",
+    "name": "protect-main-inf-002-gate-r3-checks",
+    "target": "branch",
+    "enforcement": "active",
+    "bypass_actors": [],
+    "conditions": {
+      "ref_name": {
+        "include": ["refs/heads/main"],
+        "exclude": []
+      }
+    },
+    "rules": [
+      {
+        "type": "pull_request",
+        "parameters": {
+          "required_approving_review_count": 0,
+          "dismiss_stale_reviews_on_push": false,
+          "require_code_owner_review": false,
+          "require_last_push_approval": false,
+          "required_review_thread_resolution": true,
+          "allowed_merge_methods": ["merge", "squash", "rebase"]
+        }
+      },
+      {
+        "type": "required_status_checks",
+        "parameters": {
+          "strict_required_status_checks_policy": true,
+          "do_not_enforce_on_create": false,
+          "required_status_checks": [
+            {"context": "cto-review-gate", "integration_id": null},
+            {"context": "owner-merge-authorization", "integration_id": null}
+          ]
+        }
+      },
+      {"type": "deletion"},
+      {"type": "non_fast_forward"}
+    ]
+  },
+  "conditional_restrict_updates_ruleset": {
+    "applicable": false,
+    "blocked_by": "OD-APP-MERGE",
+    "reason": "The update rule admits only bypass actors. A bypass actor and Contents write contradict the current #2 permission sentence. This object is not a request body.",
+    "name": "protect-main-inf-002-gate-r3-restrict-updates",
+    "target": "branch",
+    "enforcement": "active",
+    "bypass_actors": [
+      {
+        "actor_id": null,
+        "actor_type": "Integration",
+        "bypass_mode": "pull_request"
+      }
+    ],
+    "conditions": {
+      "ref_name": {
+        "include": ["refs/heads/main"],
+        "exclude": []
+      }
+    },
+    "rules": [
+      {
+        "type": "update",
+        "parameters": {
+          "update_allows_fetch_and_merge": false
+        }
+      }
+    ]
+  },
+  "permissions_authorized": {
+    "checks": "write",
+    "metadata": "read",
+    "contents": "read",
+    "pull_requests": "read",
+    "issues": "read",
+    "administration": "none",
+    "contents_write": false,
+    "merge_write": false,
+    "bypass_actor": false
+  }
+}

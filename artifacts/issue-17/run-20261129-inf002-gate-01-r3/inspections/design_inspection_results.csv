@@ -1,0 +1,7 @@
+test_id,finding,expected,actual,inspection_status,runtime_status
+TC-DES-001,baseline,"origin/main unchanged rulesets empty protection 404 object format sha1","d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd rulesets=[] protection=404 object_format=sha1",PASS,NOT RUN
+TC-DES-002,F-R2-01 F-R2-03,"threat delta names residuals without closing them","01_threat_model.md T-STALE T-HASH",PASS,NOT RUN
+TC-DES-003,F-R2-02,"owner acknowledgment cannot supply the verdict","VR-001..VR-012 local; runtime not run",PASS,NOT RUN
+TC-DES-004,F-R2-05,"schema fields checked and not posted","schema/rest_ruleset_excerpts.md enforcement_claim NONE",PASS,NOT RUN
+TC-DES-005,F-R2-04,"local transitions do not release on unknown outcomes","TR-001..TR-008 local no socket",PASS,NOT RUN
+REG-DES-001,regression,"r1 r2 and production settings unchanged at read time","issue 2 updated_at 2026-11-28T17:26:47Z status blocked",PASS,NOT RUN

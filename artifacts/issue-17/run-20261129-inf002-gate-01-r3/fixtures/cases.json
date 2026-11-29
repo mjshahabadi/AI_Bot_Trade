@@ -1,0 +1,996 @@
+{
+  "pinned": {
+    "login": "chatgpt-codex-connector[bot]",
+    "id": 199175422,
+    "node_id": "BOT_kgDOC98s_g",
+    "type": "Bot"
+  },
+  "binding": {
+    "repo_id": 1468659318,
+    "repo_full_name": "mjshahabadi/AI_Bot_Trade",
+    "pr_number": 17,
+    "head_commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "policy_version": "cccccccccccccccccccccccccccccccccccccccc",
+    "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+    "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+  },
+  "policy": {
+    "tests": [
+      "SEM-T1",
+      "SEM-T2"
+    ],
+    "requirements": {
+      "REQ-1": [
+        "SEM-T1"
+      ],
+      "REQ-2": [
+        "SEM-T2"
+      ]
+    },
+    "gates": [
+      "G1"
+    ],
+    "artifacts": [
+      "evidence/a.txt"
+    ],
+    "allowlist": [
+      "evidence/"
+    ]
+  },
+  "verdict_cases": [
+    {
+      "id": "VR-001",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "Recorded review.\n```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"REJECT\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n"
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    },
+    {
+      "id": "VR-002",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "The review looks acceptable, but no structured verdict is present."
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    },
+    {
+      "id": "VR-003",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"ACCEPT\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"REJECT\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n"
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    },
+    {
+      "id": "VR-004",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"INCONCLUSIVE\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n"
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    },
+    {
+      "id": "VR-005",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 1,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"ACCEPT\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n"
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    },
+    {
+      "id": "VR-006",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"ACCEPT\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\nEdited after signature.\n"
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "review_id": 101,
+        "review_sha256": "MISMATCH"
+      }
+    },
+    {
+      "id": "VR-007",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_other",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"ACCEPT\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n"
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    },
+    {
+      "id": "VR-008",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"ACCEPT\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"ffffffffffffffffffffffffffffffffffffffff\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n"
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    },
+    {
+      "id": "VR-009",
+      "expected": "SUCCESS_ELIGIBLE",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"ACCEPT\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n"
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    },
+    {
+      "id": "VR-010",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"ACCEPT\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n"
+      },
+      "owner": {
+        "decision": "ACCEPT_RECORDED_REVIEW",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    },
+    {
+      "id": "VR-011",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"ACCEPT\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n"
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "verdict": "ACCEPT",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    },
+    {
+      "id": "VR-012",
+      "expected": "FAIL",
+      "review": {
+        "review_id": 101,
+        "user_id": 199175422,
+        "node_id": "BOT_kgDOC98s_g",
+        "login": "chatgpt-codex-connector[bot]",
+        "type": "Bot",
+        "commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "body": "```json\n{\"schema\":\"cto-verdict-v1\",\"verdict\":\"MAYBE\",\"repo_id\":1468659318,\"repo_full_name\":\"mjshahabadi/AI_Bot_Trade\",\"pr_number\":17,\"head_commit_id\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"base_commit_id\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"policy_version\":\"cccccccccccccccccccccccccccccccccccccccc\",\"evidence_publication_commit_id\":\"dddddddddddddddddddddddddddddddddddddddd\",\"tested_source_commit_id\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}\n```\n"
+      },
+      "owner": {
+        "decision": "ACKNOWLEDGE",
+        "review_id": 101,
+        "review_sha256": "MATCH"
+      }
+    }
+  ],
+  "transition_cases": [
+    {
+      "id": "TR-001",
+      "expected": "CONSUMED|calls=1",
+      "steps": [
+        {
+          "op": "reserve"
+        },
+        {
+          "op": "linearize",
+          "checks_ok": true
+        },
+        {
+          "op": "http",
+          "outcome": "unknown"
+        },
+        {
+          "op": "recover",
+          "observed": "merged"
+        }
+      ]
+    },
+    {
+      "id": "TR-002",
+      "expected": "REVOKED|calls=0",
+      "steps": [
+        {
+          "op": "reserve"
+        },
+        {
+          "op": "revoke"
+        },
+        {
+          "op": "linearize",
+          "checks_ok": true
+        }
+      ]
+    },
+    {
+      "id": "TR-003",
+      "expected": "DISPATCH_UNKNOWN|calls=1",
+      "steps": [
+        {
+          "op": "reserve"
+        },
+        {
+          "op": "linearize",
+          "checks_ok": true
+        },
+        {
+          "op": "revoke"
+        },
+        {
+          "op": "http",
+          "outcome": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "TR-004",
+      "expected": "REVOKED|calls=0",
+      "steps": [
+        {
+          "op": "reserve"
+        },
+        {
+          "op": "linearize",
+          "checks_ok": false
+        }
+      ]
+    },
+    {
+      "id": "TR-005",
+      "expected": "DISPATCH_UNKNOWN|calls=0",
+      "steps": [
+        {
+          "op": "reserve"
+        },
+        {
+          "op": "linearize",
+          "checks_ok": true
+        },
+        {
+          "op": "crash"
+        },
+        {
+          "op": "recover",
+          "observed": "unclear"
+        }
+      ]
+    },
+    {
+      "id": "TR-006",
+      "expected": "DISPATCH_UNKNOWN|calls=1",
+      "steps": [
+        {
+          "op": "reserve"
+        },
+        {
+          "op": "linearize",
+          "checks_ok": true
+        },
+        {
+          "op": "http",
+          "outcome": "unknown"
+        },
+        {
+          "op": "recover",
+          "observed": "unclear"
+        }
+      ]
+    },
+    {
+      "id": "TR-007",
+      "expected": "MERGE_REJECTED|calls=1",
+      "steps": [
+        {
+          "op": "reserve"
+        },
+        {
+          "op": "linearize",
+          "checks_ok": true
+        },
+        {
+          "op": "http",
+          "outcome": "reject"
+        }
+      ]
+    },
+    {
+      "id": "TR-008",
+      "expected": "RESERVED|calls=0",
+      "steps": [
+        {
+          "op": "reserve"
+        },
+        {
+          "op": "lock_blocked"
+        }
+      ]
+    }
+  ],
+  "semantic_cases": [
+    {
+      "id": "SEM-001",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "FAIL",
+            "exit_code": 1,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": []
+    },
+    {
+      "id": "SEM-002",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": []
+    },
+    {
+      "id": "SEM-003",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 1,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": []
+    },
+    {
+      "id": "SEM-004",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": []
+    },
+    {
+      "id": "SEM-005",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [
+          {
+            "finding_id": "F1",
+            "severity": "HIGH"
+          }
+        ],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": []
+    },
+    {
+      "id": "SEM-006",
+      "expected": "PASS_SEMANTIC|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": []
+    },
+    {
+      "id": "SEM-007",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MISMATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": []
+    },
+    {
+      "id": "SEM-008",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": [
+        "src/EA.mq5"
+      ]
+    },
+    {
+      "id": "SEM-009",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          },
+          {
+            "test_id": "SEM-T3",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-9"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": []
+    },
+    {
+      "id": "SEM-010",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "FAIL",
+            "exit_code": 1,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": []
+    },
+    {
+      "id": "SEM-011",
+      "expected": "PASS_SEMANTIC|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": [
+        "evidence/log.txt"
+      ]
+    }
+  ]
+}

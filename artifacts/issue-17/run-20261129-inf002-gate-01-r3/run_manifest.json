@@ -1,0 +1,18 @@
+{
+  "issue": 17,
+  "task_id": "INF-002-GATE-01",
+  "revision": "r3",
+  "reviewed_evidence_head": "ad96c1fa44891f8362e52d12ec6af9f02c2f7758",
+  "baseline_commit": "d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd",
+  "object_format": "sha1",
+  "run_id": "run-20261129-inf002-gate-01-r3",
+  "mutation_performed": false,
+  "spend": 0,
+  "credentials_changed": false,
+  "ruleset_applied": false,
+  "issues_18_and_19": "not started",
+  "issue_2_updated_at_observed": "2026-11-28T17:26:47Z",
+  "local_fixtures": {"total": 38, "failed": 0, "proves_github_enforcement": false},
+  "acceptance": "PENDING independent GPT CTO review of r3",
+  "pull_request": "N/A — research evidence branch only; CTO r2 review said no new PR is required"
+}

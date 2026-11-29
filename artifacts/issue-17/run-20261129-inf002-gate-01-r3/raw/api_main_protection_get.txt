@@ -1,0 +1,7 @@
+HTTP/2.0 404 Not Found
+Date: Sun, 29 Nov 2026 07:55:02 GMT
+X-Github-Api-Version-Selected: 2022-11-28
+X-Oauth-Client-Id: REDACTED
+X-Oauth-Scopes: gist, read:org, repo, workflow
+
+{"message":"Branch not protected","documentation_url":"https://docs.github.com/rest/branches/branch-protection#get-branch-protection","status":"404"}
