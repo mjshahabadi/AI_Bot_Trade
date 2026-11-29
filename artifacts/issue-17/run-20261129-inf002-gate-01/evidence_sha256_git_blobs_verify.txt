@@ -1,0 +1,39 @@
+run_id=run-20261129-inf002-gate-01
+evidence_tree_head=f4a41053855fa9b4b0e75b19d0a60dc36fd9a25d
+method=sha256 of git cat-file blob bytes
+newline_conversion=none
+matches=31
+mismatches=0
+result=PASS
+note=This verify file and evidence_sha256_git_blobs.txt are excluded from the hashed set because writing them changes their bytes.
+OK  .gitattributes
+OK  01_threat_model.md
+OK  02_adr.md
+OK  03_trust_boundary.md
+OK  04_credential_isolation_plan.md
+OK  05_cto_review_protocol.md
+OK  06_owner_authorization_protocol.md
+OK  07_gate_state_machine.md
+OK  08_github_app_permission_design.md
+OK  09_github_capability_research.md
+OK  10_hosting_cost_comparison.md
+OK  11_sandbox_validation_plan.md
+OK  12_owner_decision_matrix.md
+OK  13_rtm_addendum.md
+OK  HANDOFF.md
+OK  inspections/INSPECTIONS.md
+OK  inspections/design_inspection_results.csv
+OK  proposed_ruleset_NOT_APPLIED.json
+OK  raw/api_actions_permissions.json
+OK  raw/api_branch_main_redacted.json
+OK  raw/api_collaborators_redacted.json
+OK  raw/api_environments.json
+OK  raw/api_main_protection_get.txt
+OK  raw/api_repo_redacted.json
+OK  raw/api_rules_branches_main_get.txt
+OK  raw/api_rulesets_get.txt
+OK  raw/api_teams_get.txt
+OK  raw/api_user_redacted.json
+OK  raw/gh_auth_status_redacted.txt
+OK  raw/tool_versions.txt
+OK  run_manifest.json
