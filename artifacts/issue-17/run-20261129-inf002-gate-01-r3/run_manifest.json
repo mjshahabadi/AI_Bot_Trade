@@ -12,7 +12,9 @@
   "ruleset_applied": false,
   "issues_18_and_19": "not started",
   "issue_2_updated_at_observed": "2026-11-28T17:26:47Z",
-  "local_fixtures": {"total": 38, "failed": 0, "proves_github_enforcement": false},
+  "local_fixtures": {"total": 48, "failed": 0, "proves_github_enforcement": false},
+  "supersedes_content_commit": "73a2759ddd2c182265ace2bdad7a9dccb3a89b9f",
+  "sandbox_enforcement": "BLOCKED by OD-07 and the no-provision rule",
   "acceptance": "PENDING independent GPT CTO review of r3",
   "pull_request": "N/A — research evidence branch only; CTO r2 review said no new PR is required"
 }

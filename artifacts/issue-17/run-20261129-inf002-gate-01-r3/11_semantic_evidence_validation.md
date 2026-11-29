@@ -14,7 +14,7 @@ Setting `tested_source_commit_id` equal to the head is not required and is not p
 
 ## Source-tree equivalence
 
-The service runs `git diff --name-only <tested_source_commit_id> <head_commit_id>` on objects it fetched. Every path must be empty or start with a prefix on the external policy allowlist `evidence_only_paths`. A source path outside that list is source drift and the verdict is `FAIL`. The allowlist is read from the trusted policy commit `policy_version`. The pull request does not supply it.
+The service runs `git diff --name-only <tested_source_commit_id> <head_commit_id>` on objects it fetched. Every changed path must be empty or fall under the external policy allowlist. A path is rejected when it is absolute, contains a drive prefix, or contains an empty, `.`, or `..` segment. A string prefix match on `evidence/../src/EA.mq5` is not acceptance. The allowlist is read from the trusted policy commit `policy_version`. An allowlist inside the pull-request manifest is ignored.
 
 ## Policy mapping
 
@@ -28,4 +28,4 @@ Hashes are compared only after the semantic rules. A matching digest with any se
 
 ## Fixtures
 
-SEM-001 through SEM-011 were executed locally. SEM-006 and SEM-011 returned `PASS_SEMANTIC|NOT_PROVEN`. Source drift, forged coverage, publication mismatch, digest mismatch, failing tests, and missing tests returned `FAIL|NOT_PROVEN`. GitHub runtime remains NOT RUN.
+SEM-001 through SEM-013 were executed locally. SEM-006 and SEM-011 returned `PASS_SEMANTIC|NOT_PROVEN`. Source drift, a manifest allowlist that would hide that drift, a `..` path, forged coverage, publication mismatch, digest mismatch, failing tests, and missing tests returned `FAIL|NOT_PROVEN`. GIT-001 created a temporary repository, committed an evidence-only change, and then a source change. `git diff --name-only` accepted only the evidence path and detected `src/a.txt`. The temporary repository was deleted. That git result is not a test of this project's history and it does not prove a trading test ran. GitHub runtime remains NOT RUN.

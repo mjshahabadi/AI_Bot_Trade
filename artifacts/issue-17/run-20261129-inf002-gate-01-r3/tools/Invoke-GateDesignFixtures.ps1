@@ -125,6 +125,55 @@ function Invoke-Recover($Nonce, [string]$Observed) {
     if ($Nonce.state -ne "DISPATCH_UNKNOWN") { return }
     if ($Observed -eq "merged") { $Nonce.state = "CONSUMED"; return }
     if ($Observed -eq "definitive_reject") { $Nonce.state = "MERGE_REJECTED"; return }
+    if ($Observed -eq "merged_wrong_base") { $Nonce.state = "MERGE_UNCONFIRMED"; return }
+}
+
+function Test-AllowlistedPath([string]$Path, $Prefixes) {
+    if ([string]::IsNullOrWhiteSpace($Path)) { return $false }
+    $norm = $Path.Replace("\", "/")
+    if ($norm.StartsWith("/") -or $norm.Contains(":")) { return $false }
+    foreach ($part in $norm.Split("/")) {
+        if ($part -eq "" -or $part -eq "." -or $part -eq "..") { return $false }
+    }
+    foreach ($prefix in @($Prefixes)) {
+        $pre = ([string]$prefix).Replace("\", "/").TrimEnd("/")
+        if ($norm -eq $pre -or $norm.StartsWith($pre + "/")) { return $true }
+    }
+    return $false
+}
+
+function Get-DocumentPosture($Doc) {
+    $reasons = New-Object System.Collections.Generic.List[string]
+    foreach ($set in @($Doc.authorized_ruleset, $Doc.conditional_restrict_updates_ruleset)) {
+        if ($null -eq $set) { continue }
+        $hasChecks = $false
+        $hasUpdate = $false
+        foreach ($rule in @($set.rules)) {
+            if ($rule.type -eq "required_status_checks") {
+                $hasChecks = $true
+                foreach ($item in @($rule.parameters.required_status_checks)) {
+                    if ($null -ne $item.integration_id -and [string]$item.integration_id -eq "0") { $reasons.Add("integration_zero") }
+                    $applicable = $false
+                    if ($set.PSObject.Properties.Name -contains "applicable") { $applicable = [bool]$set.applicable }
+                    if ($applicable -and ($null -eq $item.integration_id)) { $reasons.Add("integration_unbound") }
+                }
+            }
+            if ($rule.type -eq "update") {
+                $hasUpdate = $true
+                if ($null -eq $rule.parameters -or $null -eq $rule.PSObject.Properties.Name) { $reasons.Add("update_param") }
+                elseif ($null -eq $rule.parameters.PSObject.Properties["update_allows_fetch_and_merge"]) { $reasons.Add("update_param") }
+            }
+        }
+        $bypassCount = @($set.bypass_actors).Count
+        if ($hasChecks -and $bypassCount -gt 0) { $reasons.Add("checks_bypass") }
+        if ($hasChecks -and $hasUpdate -and $bypassCount -gt 0) { $reasons.Add("combined") }
+        foreach ($actor in @($set.bypass_actors)) {
+            if ($null -ne $actor.actor_id -and [string]$actor.actor_id -eq "0") { $reasons.Add("actor_zero") }
+        }
+    }
+    if ($reasons.Count -gt 0) { return "REJECT" }
+    if ($Doc.do_not_post -eq $true) { return "NOT_APPLICABLE" }
+    return "WOULD_POST"
 }
 
 function Test-Semantic($Manifest, $Policy, $Blobs, $DiffPaths) {
@@ -158,12 +207,13 @@ function Test-Semantic($Manifest, $Policy, $Blobs, $DiffPaths) {
     foreach ($name in @("tested_source_commit_id","evidence_publication_commit_id","head_commit_id","base_commit_id")) {
         if (-not (Test-CommitId ([string]$Manifest.$name))) { $reasons += "identifier" }
     }
+    $manifestAllow = $null
+    if ($Manifest.PSObject.Properties.Name -contains "allowlist") { $manifestAllow = $Manifest.allowlist }
     foreach ($path in @($DiffPaths)) {
-        $allowed = $false
-        foreach ($prefix in @($Policy.allowlist)) {
-            if ($path.StartsWith($prefix)) { $allowed = $true }
+        if (-not (Test-AllowlistedPath ([string]$path) $Policy.allowlist)) { $reasons += "source_drift" }
+        if ($null -ne $manifestAllow -and (Test-AllowlistedPath ([string]$path) $manifestAllow) -and -not (Test-AllowlistedPath ([string]$path) $Policy.allowlist)) {
+            $reasons += "policy_override"
         }
-        if (-not $allowed) { $reasons += "source_drift" }
     }
     foreach ($artifact in @($Policy.artifacts)) {
         $listed = @($Manifest.artifacts) | Where-Object { $_.path -eq $artifact } | Select-Object -First 1
@@ -263,6 +313,67 @@ foreach ($check in @($rules.authorized_ruleset.rules)) {
     }
 }
 Add-Result "SCH-007" "False" ([string]$integrationZero)
+Add-Result "SCH-008" "NOT_APPLICABLE" (Get-DocumentPosture $rules)
+
+function New-BadSketch([string]$Kind) {
+    $base = Get-Content -Raw -Path $RulesPath | ConvertFrom-Json
+    if ($Kind -eq "actor_zero") { $base.conditional_restrict_updates_ruleset.bypass_actors[0].actor_id = 0 }
+    if ($Kind -eq "checks_bypass") {
+        $base.authorized_ruleset.bypass_actors = @([pscustomobject]@{ actor_id = 1; actor_type = "Integration"; bypass_mode = "pull_request" })
+    }
+    if ($Kind -eq "combined") {
+        $base.authorized_ruleset.rules += [pscustomobject]@{ type = "update"; parameters = [pscustomobject]@{ update_allows_fetch_and_merge = $false } }
+        $base.authorized_ruleset.bypass_actors = @([pscustomobject]@{ actor_id = 1; actor_type = "Integration"; bypass_mode = "pull_request" })
+    }
+    if ($Kind -eq "update_param") { $base.conditional_restrict_updates_ruleset.rules = @([pscustomobject]@{ type = "update" }) }
+    if ($Kind -eq "integration_zero") {
+        $base.authorized_ruleset.rules[1].parameters.required_status_checks[0].integration_id = 0
+    }
+    return $base
+}
+
+Add-Result "SCH-N1" "REJECT" (Get-DocumentPosture (New-BadSketch "actor_zero"))
+Add-Result "SCH-N2" "REJECT" (Get-DocumentPosture (New-BadSketch "checks_bypass"))
+Add-Result "SCH-N3" "REJECT" (Get-DocumentPosture (New-BadSketch "combined"))
+Add-Result "SCH-N4" "REJECT" (Get-DocumentPosture (New-BadSketch "update_param"))
+Add-Result "SCH-N5" "REJECT" (Get-DocumentPosture (New-BadSketch "integration_zero"))
+
+function Invoke-TempGitEquivalence {
+    $tmp = Join-Path ([System.IO.Path]::GetTempPath()) ("r3git" + [guid]::NewGuid().ToString("N"))
+    New-Item -ItemType Directory -Force -Path (Join-Path $tmp "src") | Out-Null
+    New-Item -ItemType Directory -Force -Path (Join-Path $tmp "evidence") | Out-Null
+    try {
+        [System.IO.File]::WriteAllText((Join-Path $tmp "src\a.txt"), "v1`n")
+        & git -C $tmp -c core.autocrlf=false init -q
+        if ($LASTEXITCODE -ne 0) { throw "git init failed" }
+        & git -C $tmp -c core.autocrlf=false add -- "src/a.txt"
+        & git -C $tmp -c user.email=fixture@example.invalid -c user.name=fixture -c core.autocrlf=false commit -q -m "source"
+        if ($LASTEXITCODE -ne 0) { throw "source commit failed" }
+        $source = (& git -C $tmp rev-parse HEAD).Trim()
+        [System.IO.File]::WriteAllText((Join-Path $tmp "evidence\log.txt"), "e`n")
+        & git -C $tmp -c core.autocrlf=false add -- "evidence/log.txt"
+        & git -C $tmp -c user.email=fixture@example.invalid -c user.name=fixture -c core.autocrlf=false commit -q -m "evidence"
+        if ($LASTEXITCODE -ne 0) { throw "evidence commit failed" }
+        $pub = (& git -C $tmp rev-parse HEAD).Trim()
+        $allowedDiff = @(& git -C $tmp diff --name-only $source $pub)
+        $allowedBad = @($allowedDiff | Where-Object { -not (Test-AllowlistedPath $_ @("evidence/")) })
+        $allowOk = ($allowedBad.Count -eq 0 -and $allowedDiff.Count -ge 1 -and $source -ne $pub)
+        [System.IO.File]::WriteAllText((Join-Path $tmp "src\a.txt"), "v2`n")
+        & git -C $tmp -c core.autocrlf=false add -- "src/a.txt"
+        & git -C $tmp -c user.email=fixture@example.invalid -c user.name=fixture -c core.autocrlf=false commit -q -m "drift"
+        if ($LASTEXITCODE -ne 0) { throw "drift commit failed" }
+        $drift = (& git -C $tmp rev-parse HEAD).Trim()
+        $driftDiff = @(& git -C $tmp diff --name-only $source $drift)
+        $driftHit = @($driftDiff | Where-Object { $_ -replace '\\','/' -eq "src/a.txt" })
+        $driftOk = ($driftHit.Count -eq 1)
+        if ($allowOk -and $driftOk) { return "ALLOW_ONLY|DRIFT_DETECTED" }
+        return "FAIL"
+    } finally {
+        if (Test-Path $tmp) { Remove-Item -Recurse -Force $tmp }
+    }
+}
+
+Add-Result "GIT-001" "ALLOW_ONLY|DRIFT_DETECTED" (Invoke-TempGitEquivalence)
 
 $path = Join-Path $OutDir "fixture_results.csv"
 $rows | Export-Csv -Path $path -NoTypeInformation -Encoding ASCII

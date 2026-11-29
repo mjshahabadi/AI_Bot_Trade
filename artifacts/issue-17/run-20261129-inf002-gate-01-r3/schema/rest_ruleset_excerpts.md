@@ -20,7 +20,7 @@ Source: https://docs.github.com/en/rest/repos/rules?apiVersion=2022-11-28
 
 The fetched schema does not define a per-rule bypass list. Bypass actors belong to the ruleset. Two rulesets are therefore the schema shape that can put a bypass actor on one group of rules and on none of another. This package does not claim GitHub evaluates `bypass_rules` that way until a sandbox records it.
 
-`actor_id` 0 is an integer. The fetched page does not say the API rejects 0. R3 preflight rejects 0, null, and a missing id for an Integration actor before any request is built. The sandbox negative case remains NOT RUN.
+`actor_id` 0 is an integer. The fetched page does not say the API rejects 0. R3 preflight rejects 0 before a request body is built. Posting that negative to GitHub is BLOCKED by OD-07 and the no-provision rule. It is not PASS.
 
 ## Merge endpoints
 

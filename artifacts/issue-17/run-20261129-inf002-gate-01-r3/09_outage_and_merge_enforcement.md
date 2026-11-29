@@ -23,9 +23,9 @@ The sync merge endpoint's fetched body does not list `bypass_rules`. The async m
 
 Blocked by `OD-APP-MERGE`. `applicable` is false.
 
-1. The checks ruleset above keeps `bypass_actors` empty. The App is not on that list, so a later `bypass_rules=true` is not a design permission to skip required checks. Whether GitHub honors that split is sandbox case SBX-SPLIT-BYPASS, NOT RUN.
+1. The checks ruleset above keeps `bypass_actors` empty. The App is not on that list, so a later `bypass_rules=true` is not a design permission to skip required checks. Whether GitHub honors that split is sandbox case SBX-SPLIT-BYPASS, BLOCKED by OD-07, not PASS.
 2. A second ruleset contains only `update`, with `update_allows_fetch_and_merge=false`. Its only bypass actor is the App, `actor_type=Integration`, `bypass_mode=pull_request`, `actor_id=null` until a real positive App id exists. `actor_id` 0 is not a placeholder this design will post.
 3. If an owner amendment later allows Contents write, the client calls merge-async with `sha` set to the validated head and `bypass_rules=false`. A `true` value is a failed review of that future ticket.
 4. While that service is stopped, humans who are not bypass actors on the update ruleset cannot update `main` only if GitHub enforces the posted update rule. That sentence is not a current guarantee.
 
-Sandbox proof is mandatory before any production ruleset. If a write-token human can merge a green pull request while the empty-bypass checks ruleset is the only active ruleset, that result confirms `RESIDUAL-STALE-SUCCESS` and does not authorize production.
+Sandbox enforcement is BLOCKED. OD-07, the sandbox repository name, is unresolved, and this ticket forbids provisioning. SBX-SPLIT-BYPASS, SBX-ACTOR-ZERO, SBX-OMIT-INTEGRATION, SBX-OUT-HUMAN, and SBX-UPDATE-LOCK are therefore not PASS. If a later disposable repository shows that a write-token human can merge a green pull request while only the empty-bypass checks ruleset is active, that result confirms `RESIDUAL-STALE-SUCCESS` and still does not authorize production.

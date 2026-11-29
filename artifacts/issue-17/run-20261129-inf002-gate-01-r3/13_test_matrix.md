@@ -24,6 +24,7 @@ Local rows were executed by `tools/Invoke-GateDesignFixtures.ps1` on this host. 
 | TR-006 | HTTP unknown and unclear recovery | DISPATCH_UNKNOWN, not UNUSED | Local PASS |
 | TR-007 | Definitive rejection | MERGE_REJECTED, not UNUSED | Local PASS |
 | TR-008 | Competing pull request while another is DISPATCHED | stays RESERVED, no call | Local PASS |
+| TR-009 | Timeout, then recovery sees a merge on a different base | MERGE_UNCONFIRMED, one call, not UNUSED | Local PASS |
 | SEM-001 | Failing test with matching digest shape | FAIL and NOT_PROVEN | Local PASS |
 | SEM-002 | Missing required test | FAIL and NOT_PROVEN | Local PASS |
 | SEM-003 | PASS with non-zero exit code | FAIL and NOT_PROVEN | Local PASS |
@@ -35,18 +36,22 @@ Local rows were executed by `tools/Invoke-GateDesignFixtures.ps1` on this host. 
 | SEM-009 | PASS for a test id outside the policy | FAIL and NOT_PROVEN | Local PASS |
 | SEM-010 | Mapped test is FAIL | FAIL and NOT_PROVEN | Local PASS |
 | SEM-011 | Diff path on the evidence allowlist | PASS_SEMANTIC and NOT_PROVEN | Local PASS |
-| SCH-001 .. SCH-007 | Ruleset sketch preflight | Empty checks bypass, null actor id, no contents write, update parameter present, both rulesets inapplicable, no integration id 0 | Local PASS |
+| SEM-012 | Manifest allowlist would permit a source path the external policy rejects | FAIL and NOT_PROVEN | Local PASS |
+| SEM-013 | Path `evidence/../src/EA.mq5` | FAIL and NOT_PROVEN | Local PASS |
+| SCH-001 .. SCH-008 | Ruleset sketch preflight | Empty checks bypass, null actor id, no contents write, update parameter present, both rulesets inapplicable, no integration id 0, posture NOT_APPLICABLE | Local PASS |
+| SCH-N1 .. SCH-N5 | Negative sketches: actor id 0, bypass on the checks ruleset, combined bypass, missing update parameter, integration id 0 | REJECT | Local PASS |
+| GIT-001 | Temporary git repository, evidence-only diff then source drift | ALLOW_ONLY and DRIFT_DETECTED | Local PASS |
 
 ## Not run
 
 | Id | Expected when a disposable repository exists | Status |
 |---|---|---|
-| SBX-SPLIT-BYPASS | App `bypass_rules=true` still cannot skip the checks ruleset whose bypass list is empty | NOT RUN |
-| SBX-ACTOR-ZERO | Posting `actor_id` 0 is recorded and not assumed to fail | NOT RUN |
-| SBX-OMIT-INTEGRATION | A check from another app is rejected only when `integration_id` is set | NOT RUN |
-| SBX-OUT-HUMAN | Service stopped, old check green, human merge under the authorized ruleset | NOT RUN. The design expects this may succeed. That result would confirm the residual, not close it. |
-| SBX-UPDATE-LOCK | Update rule with an empty bypass list rejects every update, including a valid pull request | NOT RUN |
-| SBX-ASYNC-202 | HTTP 202 then a timeout stays unknown and does not release the nonce | NOT RUN |
+| SBX-SPLIT-BYPASS | App `bypass_rules=true` still cannot skip the checks ruleset whose bypass list is empty | BLOCKED. OD-07 is unresolved and this ticket forbids provisioning. Not PASS. |
+| SBX-ACTOR-ZERO | Posting `actor_id` 0 is recorded and not assumed to fail | BLOCKED by OD-07. Not PASS. |
+| SBX-OMIT-INTEGRATION | A check from another app is rejected only when `integration_id` is set | BLOCKED by OD-07. Not PASS. |
+| SBX-OUT-HUMAN | Service stopped, old check green, human merge under the authorized ruleset | BLOCKED by OD-07. The design expects this may succeed and would confirm the residual, not close it. Not PASS. |
+| SBX-UPDATE-LOCK | Update rule with an empty bypass list rejects every update, including a valid pull request | BLOCKED by OD-07. Not PASS. |
+| SBX-ASYNC-202 | HTTP 202 then a timeout stays unknown and does not release the nonce | BLOCKED by OD-07. Not PASS. |
 | TC-DES-001 .. TC-DES-005, REG-DES-001 | Read-only inspections in `inspections/INSPECTIONS.md` | Inspection recorded separately. Runtime NOT RUN. |
 
 No row above is a production PASS.

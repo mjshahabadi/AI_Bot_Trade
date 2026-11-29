@@ -11,6 +11,6 @@ Host `WIN-8F5G6TCFF1J`. PowerShell `5.1.17763.9376`. Git `2.51.2.windows.1`. UTC
 | TC-DES-005 | Local transition fixtures | TR-001 through TR-008 passed with no socket. GitHub race behavior is not claimed. | PASS | NOT RUN |
 | REG-DES-001 | Production mutation and prior evidence | R1 and r2 paths were not edited. Issue #2 `updated_at` at read time was `2026-11-28T17:26:47Z` and label `status:blocked`. Issues #18 and #19 were `status:backlog`. | PASS for this read | NOT RUN |
 
-Local design fixtures: 38 PASS, 0 FAIL. See `fixture_results.csv`. Those rows are not GitHub runtime results.
+Local design fixtures: 48 PASS, 0 FAIL. See `fixture_results.csv`. Those rows are not GitHub runtime results. Sandbox enforcement is BLOCKED by OD-07, not PASS.
 
 AC-001 through AC-005 remain UNVERIFIED for acceptance.

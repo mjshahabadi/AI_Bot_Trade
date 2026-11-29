@@ -11,5 +11,6 @@ R2 `01_threat_model.md` remains the historical statement. Where it says a non-by
 | T-STALE | Service is down and an old check is green | Authorized design does not block a human merge of that commit. | `RESIDUAL-STALE-SUCCESS`. Not accepted as the desired end state. Not claimed closed. |
 | T-SAME-SHA | Same head on two pull requests | Both fail closed for a future merge caller. The authorized service does not merge either one. | Runtime NOT RUN. |
 | T-HASH | Matching evidence hashes | `execution_proof=NOT_PROVEN`. | Hashes do not prove the tests ran. |
+| T-SVC | Review service publishes success without a parsed ACCEPT verdict, or treats its own earlier success as merge authority | The authorized machine has no merge state. Missing, negative, and ambiguous verdicts stay `CLOSED`. A green check is an audit record. | Service compromise after a real ACCEPT is still a residual. Sandbox enforcement of that rule is blocked by OD-07. |
 
 No trading threat is in scope. Trading behavior is unchanged.

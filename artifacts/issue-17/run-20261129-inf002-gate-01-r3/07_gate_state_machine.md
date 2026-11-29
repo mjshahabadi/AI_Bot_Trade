@@ -29,7 +29,8 @@ stateDiagram-v2
   DISPATCHED --> CONSUMED: parsed and confirmed merge
   DISPATCHED --> MERGE_REJECTED: definitive rejection
   DISPATCHED --> DISPATCH_UNKNOWN: timeout, 5xx, or crash
-  DISPATCH_UNKNOWN --> CONSUMED: recovery observes merge
+  DISPATCH_UNKNOWN --> CONSUMED: recovery observes merge on the authorized base
+  DISPATCH_UNKNOWN --> MERGE_UNCONFIRMED: recovery observes merge on a different base
   DISPATCH_UNKNOWN --> MERGE_REJECTED: recovery observes definitive rejection
 ```
 

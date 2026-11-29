@@ -397,6 +397,27 @@
           "op": "lock_blocked"
         }
       ]
+    },
+    {
+      "id": "TR-009",
+      "expected": "MERGE_UNCONFIRMED|calls=1",
+      "steps": [
+        {
+          "op": "reserve"
+        },
+        {
+          "op": "linearize",
+          "checks_ok": true
+        },
+        {
+          "op": "http",
+          "outcome": "unknown"
+        },
+        {
+          "op": "recover",
+          "observed": "merged_wrong_base"
+        }
+      ]
     }
   ],
   "semantic_cases": [
@@ -990,6 +1011,119 @@
       ],
       "diff_paths": [
         "evidence/log.txt"
+      ]
+    },
+    {
+      "id": "SEM-012",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        },
+        "allowlist": [
+          "src/"
+        ]
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": [
+        "src/EA.mq5"
+      ]
+    },
+    {
+      "id": "SEM-013",
+      "expected": "FAIL|NOT_PROVEN",
+      "manifest": {
+        "tested_source_commit_id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "evidence_publication_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "head_commit_id": "dddddddddddddddddddddddddddddddddddddddd",
+        "base_commit_id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "blocking_findings": [],
+        "results": [
+          {
+            "test_id": "SEM-T1",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-1"
+            ]
+          },
+          {
+            "test_id": "SEM-T2",
+            "status": "PASS",
+            "exit_code": 0,
+            "requirement_ids": [
+              "REQ-2"
+            ]
+          }
+        ],
+        "quality_gates": [
+          {
+            "id": "G1",
+            "status": "PASS"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "evidence/a.txt",
+            "git_blob_sha256": "MATCH"
+          }
+        ],
+        "provenance": {
+          "runner_host": "fixture",
+          "utc_start": "2026-11-29T00:00:00Z",
+          "utc_end": "2026-11-29T00:01:00Z"
+        }
+      },
+      "blobs": [
+        {
+          "path": "evidence/a.txt",
+          "bytes": "evidence-bytes"
+        }
+      ],
+      "diff_paths": [
+        "evidence/../src/EA.mq5"
       ]
     }
   ]

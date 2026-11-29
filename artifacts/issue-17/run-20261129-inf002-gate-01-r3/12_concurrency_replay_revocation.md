@@ -19,8 +19,9 @@ One repository lock allows only one nonce to be `DISPATCHED` or `DISPATCH_UNKNOW
 | `DISPATCHED` | `CONSUMED` | Parsed merge success for that head, confirmed by a later read of the pull request. |
 | `DISPATCHED` | `MERGE_REJECTED` | Parsed definitive rejection, pull request still unmerged, head unchanged. |
 | `DISPATCHED` | `DISPATCH_UNKNOWN` | Timeout, connection loss, HTTP 5xx, truncated body, or crash before a parsed response. |
-| `DISPATCH_UNKNOWN` | `CONSUMED` | Recovery reads a merged pull request for that head. |
+| `DISPATCH_UNKNOWN` | `CONSUMED` | Recovery reads a merged pull request for that head and the merge base is still the authorized base. |
 | `DISPATCH_UNKNOWN` | `MERGE_REJECTED` | Recovery has a definitive rejection and the pull request is unmerged with the same head. |
+| `DISPATCH_UNKNOWN` | `MERGE_UNCONFIRMED` | Recovery sees a merge whose base is not the authorized base. Terminal. No release and no success. |
 | `CONSUMED`, `REVOKED`, `MERGE_REJECTED` | terminal | No release and no second merge call. |
 
 Revocation after `DISPATCHED` or `DISPATCH_UNKNOWN` sets a revoke-requested flag and does not change the state, does not release the nonce, and does not start a second call. An unclear recovery observation leaves `DISPATCH_UNKNOWN`.
@@ -35,8 +36,8 @@ Definitive success is a parsed body with `merged=true` and a matching sha, plus 
 
 ## Base drift and same-head pull requests
 
-If the fetched base no longer equals the authorized base at linearization, the nonce moves `RESERVED -> REVOKED` and no HTTP call is made. Two open pull requests with the same head both fail closed; the service does not choose one of them by check color.
+If the fetched base no longer equals the authorized base at linearization, the nonce moves `RESERVED -> REVOKED` and no HTTP call is made. If the base changes after dispatch, recovery must not mark `CONSUMED` and must not return the nonce to `UNUSED`. The state is `MERGE_UNCONFIRMED`. Two open pull requests with the same head both fail closed; the service does not choose one of them by check color.
 
 ## Fixtures
 
-TR-001 through TR-008 executed locally. Timeout followed by an observed server merge became `CONSUMED` with one call. Revoke-before made no call. Revoke-after left the in-flight outcome unknown and did not release. Base drift made no call. Crash recovery stayed `DISPATCH_UNKNOWN`. A definitive local rejection became `MERGE_REJECTED`, not `UNUSED`. A second pull request did not linearize while another nonce was `DISPATCHED`. These fixtures do not open a network socket. GitHub race tests remain NOT RUN.
+TR-001 through TR-009 executed locally. Timeout followed by an observed server merge on the same base became `CONSUMED` with one call. The same timeout followed by a merge on a different base became `MERGE_UNCONFIRMED` with one call. Revoke-before made no call. Revoke-after left the in-flight outcome unknown and did not release. Base drift before linearization made no call. Crash recovery stayed `DISPATCH_UNKNOWN`. A definitive local rejection became `MERGE_REJECTED`, not `UNUSED`. A second pull request did not linearize while another nonce was `DISPATCHED`. These fixtures do not open a network socket. GitHub race tests remain NOT RUN.

@@ -12,6 +12,7 @@ artifacts/issue-17/run-20261129-inf002-gate-01-r3/12_concurrency_replay_revocati
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/13_test_matrix.md
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/14_owner_decision_matrix.md
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/15_rtm_addendum.md
+artifacts/issue-17/run-20261129-inf002-gate-01-r3/16_acceptance_self_review.md
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/FILE_INVENTORY.txt
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/HANDOFF.md
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/fixtures/cases.json
@@ -28,6 +29,7 @@ artifacts/issue-17/run-20261129-inf002-gate-01-r3/raw/issue19_status.json
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/raw/issue2_status.json
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/raw/object_format.txt
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/raw/origin_main_sha.txt
+artifacts/issue-17/run-20261129-inf002-gate-01-r3/raw/post_push_regression.txt
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/raw/pre_change_head.txt
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/raw/tool_versions.txt
 artifacts/issue-17/run-20261129-inf002-gate-01-r3/run_manifest.json
