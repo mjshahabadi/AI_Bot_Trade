@@ -1,0 +1,7 @@
+content_commit=634b67a4f3d7766922df5d4d44aff9570ea8ba4d
+method=sha256(git cat-file blob)
+inventory_paths=10
+batch_size=4
+batch_recompute_matches_full_developer_run=True
+independent_verification=NOT_DONE
+class=developer_recompute

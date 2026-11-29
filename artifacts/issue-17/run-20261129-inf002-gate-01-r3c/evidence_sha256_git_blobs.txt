@@ -1,0 +1,10 @@
+8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992  artifacts/issue-17/run-20261129-inf002-gate-01-r3c/.gitattributes
+2bbfeba1870a8f48e3a88fbd6c8222d66b24f1a966dbf616df5d6320ed374c64  artifacts/issue-17/run-20261129-inf002-gate-01-r3c/00_correction_matrix.md
+6c56cdf74d6c06ad3f13e6e9e205e4eb41518bb3080b474ce3c6a22df6538ac8  artifacts/issue-17/run-20261129-inf002-gate-01-r3c/FILE_INVENTORY.txt
+f9205e52136edbd49d2d7296bdc0bde9b7c75c188c392cfd9acb46dcfe372b1e  artifacts/issue-17/run-20261129-inf002-gate-01-r3c/HANDOFF.md
+8fab40b681331a3502628306ebc77e4faecb87158df9966479a7bff4ddf8dc42  artifacts/issue-17/run-20261129-inf002-gate-01-r3c/OWNER_DECISION_BRIEF.md
+b6f0b438985eaae5532f87fbd7d7447091cca6d0a1d2e32806b64a94a652cafc  artifacts/issue-17/run-20261129-inf002-gate-01-r3c/inspections/fixture_results.csv
+714203933c9dfd4b0934250e790111360ef1cebe6c5263aca01edf663c3bc99d  artifacts/issue-17/run-20261129-inf002-gate-01-r3c/inspections/provenance.txt
+05534b56a60a82e7ac494282920c507a40be86788f2e62087ff8c21e0be1353a  artifacts/issue-17/run-20261129-inf002-gate-01-r3c/raw/pr15_connector_capability.json
+c44c456c1e8406f7e6b7dd098aef4d2eaaad2332281edff4bde9943edb2f0100  artifacts/issue-17/run-20261129-inf002-gate-01-r3c/tools/Invoke-GateCorrectionFixtures.ps1
+3b083df5428940e4b4606b70312fb51c139902ed2c6162d123cc2ff145438f65  artifacts/issue-17/run-20261129-inf002-gate-01-r3c/tools/Verify-GitBlobSha256Batch.ps1
