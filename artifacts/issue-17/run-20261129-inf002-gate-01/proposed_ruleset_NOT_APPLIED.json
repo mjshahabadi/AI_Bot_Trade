@@ -1,0 +1,53 @@
+{
+  "status": "NOT_APPLIED",
+  "do_not_post": true,
+  "reason": "Design artifact for a future sandbox. Production main must stay unprotected until #19 is accepted and the owner authorizes #2.",
+  "name": "protect-main-inf-002-gate",
+  "target": "branch",
+  "enforcement": "active",
+  "conditions": {
+    "ref_name": {
+      "include": ["refs/heads/main"],
+      "exclude": []
+    }
+  },
+  "bypass_actors": [],
+  "rules": [
+    {
+      "type": "pull_request",
+      "parameters": {
+        "required_approving_review_count": 0,
+        "dismiss_stale_reviews_on_push": false,
+        "require_code_owner_review": false,
+        "require_last_push_approval": false,
+        "required_review_thread_resolution": true,
+        "allowed_merge_methods": ["merge", "squash", "rebase"]
+      }
+    },
+    {
+      "type": "required_status_checks",
+      "parameters": {
+        "strict_required_status_checks_policy": true,
+        "do_not_enforce_on_create": false,
+        "required_status_checks": [
+          {
+            "context": "cto-review-gate",
+            "integration_id": 0
+          },
+          {
+            "context": "owner-merge-authorization",
+            "integration_id": 0
+          }
+        ]
+      }
+    },
+    { "type": "non_fast_forward" },
+    { "type": "deletion" }
+  ],
+  "notes": [
+    "integration_id 0 is a placeholder. Replace with check_run.app.id from the sandbox App before any apply step.",
+    "Do not add a restrict-updates rule with an empty bypass list. That rule blocks every push, including a valid merge.",
+    "Zero approving reviews is intentional under CR-INF-002-001. The App checks are the gate.",
+    "Phase A proposed required_approving_review_count 1 and require_last_push_approval true. Those settings belong to the retired second-human design and are not copied."
+  ]
+}

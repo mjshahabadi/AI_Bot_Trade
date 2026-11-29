@@ -1,0 +1,7 @@
+github.com
+  account: mjshahabadi
+  protocol: https
+  credential_store: keyring
+  token: REDACTED
+  token_scopes: gist, read:org, repo, workflow
+  note: raw token not recorded

@@ -1,0 +1,7 @@
+test_id,requirement,class,expected,actual,inspection_status,runtime_status
+TC-DES-001,AC-002,design-inspection,"origin/main equals d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd; main unprotected; rulesets empty; authenticated actor is owner admin","main sha d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd protected=false; protection GET HTTP 404; rulesets []; rules for main []; collaborator mjshahabadi admin; gh scopes gist read:org repo workflow",PASS,NOT RUN
+TC-DES-002,AC-001,design-inspection,"Each listed threat has a control and a residual risk",T1-T14 in 01_threat_model.md,PASS,NOT RUN
+TC-DES-003,AC-003,design-inspection,"CTO channel and owner channel are specified and comments are not either channel","05_cto_review_protocol.md and 06_owner_authorization_protocol.md; comment URL is not a proof field",PASS,NOT RUN
+TC-DES-004,AC-002,design-inspection,"Platform constraints cited from official docs or from a read API response in this run","09_github_capability_research.md with fetch date 2026-11-29 and raw API files",PASS,NOT RUN
+TC-DES-005,AC-003,design-inspection,"Stale success, revocation, and race have executable sandbox cases",SBX-005 SBX-006 SBX-008 SBX-009 SBX-011 SBX-018 in 11_sandbox_validation_plan.md,PASS,NOT RUN
+REG-DES-001,AC-004,design-inspection,"No write to production main, rulesets, issue 2 body, INF-001, or trading sources","Evidence branch only; ruleset file marked NOT_APPLIED; issue 2 updated_at still 2026-11-28T17:26:47Z at inspection time; post-push re-read is recorded after publish",PASS,NOT RUN

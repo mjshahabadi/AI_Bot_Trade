@@ -1,0 +1,31 @@
+{
+  "issue": 17,
+  "task_id": "INF-002-GATE-01",
+  "requirement_ids": ["REQ-INF-002", "CR-INF-002-001", "REQ-INF-002-GATE-01"],
+  "rule_ids": ["RULE-GOV-002"],
+  "run_id": "run-20261129-inf002-gate-01",
+  "phase": "research-trust-model",
+  "baseline_commit": "d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd",
+  "origin_main_at_inspection": "d5fa8fe75747f85e6ed3d7f15e408457f4abd6bd",
+  "host": "WIN-8F5G6TCFF1J",
+  "execution_timestamp_utc": "2026-11-29T04:47:44Z",
+  "mutation_performed": false,
+  "spend": 0,
+  "credentials_provisioned": false,
+  "ruleset_applied": false,
+  "pr_url": null,
+  "issue_2_updated_at_observed": "2026-11-28T17:26:47Z",
+  "issue_16_updated_at_observed": "2026-11-28T17:26:50Z",
+  "issue_18_updated_at_observed": "2026-11-28T17:26:25Z",
+  "issue_19_updated_at_observed": "2026-11-28T17:26:27Z",
+  "inspections": [
+    {"id": "TC-DES-001", "inspection_status": "PASS", "runtime_status": "NOT RUN"},
+    {"id": "TC-DES-002", "inspection_status": "PASS", "runtime_status": "NOT RUN"},
+    {"id": "TC-DES-003", "inspection_status": "PASS", "runtime_status": "NOT RUN"},
+    {"id": "TC-DES-004", "inspection_status": "PASS", "runtime_status": "NOT RUN"},
+    {"id": "TC-DES-005", "inspection_status": "PASS", "runtime_status": "NOT RUN"},
+    {"id": "REG-DES-001", "inspection_status": "PASS", "runtime_status": "NOT RUN"}
+  ],
+  "architecture_recommendation": "ADR-INF-002-GATE-01",
+  "acceptance": "PENDING independent GPT CTO review"
+}
