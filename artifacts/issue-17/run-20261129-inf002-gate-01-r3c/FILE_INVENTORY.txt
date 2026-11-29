@@ -1,0 +1,10 @@
+artifacts/issue-17/run-20261129-inf002-gate-01-r3c/.gitattributes
+artifacts/issue-17/run-20261129-inf002-gate-01-r3c/00_correction_matrix.md
+artifacts/issue-17/run-20261129-inf002-gate-01-r3c/FILE_INVENTORY.txt
+artifacts/issue-17/run-20261129-inf002-gate-01-r3c/HANDOFF.md
+artifacts/issue-17/run-20261129-inf002-gate-01-r3c/OWNER_DECISION_BRIEF.md
+artifacts/issue-17/run-20261129-inf002-gate-01-r3c/inspections/fixture_results.csv
+artifacts/issue-17/run-20261129-inf002-gate-01-r3c/inspections/provenance.txt
+artifacts/issue-17/run-20261129-inf002-gate-01-r3c/raw/pr15_connector_capability.json
+artifacts/issue-17/run-20261129-inf002-gate-01-r3c/tools/Invoke-GateCorrectionFixtures.ps1
+artifacts/issue-17/run-20261129-inf002-gate-01-r3c/tools/Verify-GitBlobSha256Batch.ps1

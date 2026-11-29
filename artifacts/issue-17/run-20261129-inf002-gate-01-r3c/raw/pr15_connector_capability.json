@@ -1,0 +1,20 @@
+{
+  "inspection": "read-only GET /repos/mjshahabadi/AI_Bot_Trade/pulls/15/reviews",
+  "inspected_at_utc": "2026-11-29T14:50:27Z",
+  "pull_request": {"number": 15, "state": "closed", "merged": true, "head": "8224d7efa84acac14cb5d54e40040f535b811f28", "base": "aebe8cd62aaf15f84d4001f15a8b828c92202b77", "base_ref": "main"},
+  "review_count": 6,
+  "bodies_stored": false,
+  "cto_verdict_v1_count": 0,
+  "json_fence_count": 0,
+  "reviews": [
+    {"id": 6090276231, "login": "chatgpt-codex-connector[bot]", "user_id": 199175422, "node_id": "BOT_kgDOC98s_g", "type": "Bot", "state": "COMMENTED", "commit_id": "c12b74dc12d5a53d68bd770b6e55721f675af700", "body_sha256": "5e3ff7097eb43dd84e591dff8b04c436821915d837e1f656094ccf7f8147f173", "receipt": "codex-review-receipt:v1", "receipt_payload": "empty", "structured_verdict": false},
+    {"id": 6090442884, "login": "chatgpt-codex-connector[bot]", "user_id": 199175422, "node_id": "BOT_kgDOC98s_g", "type": "Bot", "state": "COMMENTED", "commit_id": "003f17eda16972f94e40bebacb0d82014d2654dd", "body_sha256": "a100ec1952d8a424b181a8bfa5061205c9c4b3549f68f8bab0e0cb0e9c910b37", "receipt": "codex-review-receipt:v1", "receipt_payload": "empty", "structured_verdict": false},
+    {"id": 6091247052, "login": "chatgpt-codex-connector[bot]", "user_id": 199175422, "node_id": "BOT_kgDOC98s_g", "type": "Bot", "state": "COMMENTED", "commit_id": "46518b3c6a696171ff7ef26afe2c320cddb9feda", "body_sha256": "5feaf7639ddddc7dec7a5dffb348eb4f4cf425b2014ef73c52455d18e5572377", "receipt": "codex-review-receipt:v1", "receipt_payload": "empty", "structured_verdict": false},
+    {"id": 6095194383, "login": "chatgpt-codex-connector[bot]", "user_id": 199175422, "node_id": "BOT_kgDOC98s_g", "type": "Bot", "state": "COMMENTED", "commit_id": "9f9f1daef0620d3f82dc05a080f29b402251673e", "body_sha256": "9e32503ad196a498acf5ab8dc09b7455c587a8ae2e7edfc178c1e37607ff6196", "receipt": "codex-review-receipt:v1", "receipt_payload": "empty", "structured_verdict": false},
+    {"id": 6096965028, "login": "mjshahabadi", "user_id": 32020042, "type": "User", "state": "COMMENTED", "commit_id": "9f9f1daef0620d3f82dc05a080f29b402251673e", "structured_verdict": false},
+    {"id": 6098247687, "login": "mjshahabadi", "user_id": 32020042, "type": "User", "state": "COMMENTED", "commit_id": "8224d7efa84acac14cb5d54e40040f535b811f28", "structured_verdict": false}
+  ],
+  "capability": "NOT_DEMONSTRATED",
+  "finding": "No observed review contains cto-verdict-v1, a JSON verdict object, or a non-empty receipt payload. Connector state is COMMENTED. The API commit_id is 40 hex. This does not approve or reject a future verdict channel."
+}
+
