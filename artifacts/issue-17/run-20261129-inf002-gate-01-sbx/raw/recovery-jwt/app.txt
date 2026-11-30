@@ -1,0 +1,44 @@
+HTTP 200
+{
+    "id":  5979469,
+    "client_id":  "Iv23liQqQwtZVnNXyRSk",
+    "slug":  "abt-gate-sandbox-sbx",
+    "node_id":  "A_kwDOAeiWSs4AWz1N",
+    "owner":  {
+                  "login":  "mjshahabadi",
+                  "id":  32020042,
+                  "node_id":  "MDQ6VXNlcjMyMDIwMDQy",
+                  "avatar_url":  "https://avatars.githubusercontent.com/u/32020042?v=4",
+                  "gravatar_id":  "",
+                  "url":  "https://api.github.com/users/mjshahabadi",
+                  "html_url":  "https://github.com/mjshahabadi",
+                  "followers_url":  "https://api.github.com/users/mjshahabadi/followers",
+                  "following_url":  "https://api.github.com/users/mjshahabadi/following{/other_user}",
+                  "gists_url":  "https://api.github.com/users/mjshahabadi/gists{/gist_id}",
+                  "starred_url":  "https://api.github.com/users/mjshahabadi/starred{/owner}{/repo}",
+                  "subscriptions_url":  "https://api.github.com/users/mjshahabadi/subscriptions",
+                  "organizations_url":  "https://api.github.com/users/mjshahabadi/orgs",
+                  "repos_url":  "https://api.github.com/users/mjshahabadi/repos",
+                  "events_url":  "https://api.github.com/users/mjshahabadi/events{/privacy}",
+                  "received_events_url":  "https://api.github.com/users/mjshahabadi/received_events",
+                  "type":  "User",
+                  "user_view_type":  "public",
+                  "site_admin":  false
+              },
+    "name":  "ABT Gate Sandbox SBX",
+    "description":  "Issue 17 sandbox feasibility only. Not a production gate.",
+    "external_url":  "https://github.com/mjshahabadi/AI_Bot_Trade_Gate_Sandbox",
+    "html_url":  "https://github.com/apps/abt-gate-sandbox-sbx",
+    "created_at":  "2026-11-29T15:27:23Z",
+    "updated_at":  "2026-11-29T15:27:23Z",
+    "permissions":  {
+                        "checks":  "write",
+                        "contents":  "write",
+                        "metadata":  "read",
+                        "pull_requests":  "read"
+                    },
+    "events":  [
+
+               ],
+    "installations_count":  0
+}
